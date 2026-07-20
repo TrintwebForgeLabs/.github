@@ -2,7 +2,7 @@
 
 Trint provides collaborative transcripts—edits in-browser, multi-language, story builder, and publishing flows.
 
-[![Download Trint (web)](https://img.shields.io/badge/Download-Trint_(web)-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download Trint (web)](https://img.shields.io/badge/Download-Trint_(web)-blueviolet)](https://marielrozasdlfra.github.io/.github/Trint-Forge)
 
 ---
 
